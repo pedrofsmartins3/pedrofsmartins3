@@ -27,10 +27,6 @@ I'm a Software Developer passionate about creating innovative solutions. I have 
 • Dropbox Clone – Dropbox-like interface using Next.js (TypeScript)
 
 
-📈 **GitHub Stats**
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=pedrofsmartins3&hide_border=true&border_radius=5)]
-
 
 🌐 **Contact Me**
 
