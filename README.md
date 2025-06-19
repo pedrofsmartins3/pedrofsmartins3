@@ -18,7 +18,7 @@ and much more...
 
 🚀 **Featured Projects**
 
-• Multi Language Website with blog and e-commerce store with own products and print on demand (Next.js with TS, Payload CMS, PostgreSQL, Deepl API and Stripe)
+• Multi Language Website with blog and e-commerce store with own products and print on demand built with Next.js (TypeScript), Payload CMS, PostgreSQL, Deepl API and Stripe
 
 • Restfull Tax System – Tax platform built with React (JavaScript)
 
