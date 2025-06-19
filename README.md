@@ -11,14 +11,14 @@ I'm a Software Developer passionate about creating innovative solutions. I have 
 
 🧩 Styled Components, Tailwind CSS, MUI (Material UI), Shadcn, PrimeReact, Headless UI, Rombo, Framer Motion, Nuka Carousel, Embla Carousel
 
-🔧 Git, GitHub, GitLab, Figma, Jira, PgAdmin, Insomnia, Swagger, Vercel, Netlify, Stripe API, Printfull API, Deeply API
+🔧 Git, GitHub, GitLab, Figma, Jira, PgAdmin, Insomnia, Swagger, Vercel, Netlify, Stripe API, Printfull API, Deepl API
 
 and much more...
 
 
 🚀 **Featured Projects**
 
-• Multi Language Website with blog and e-commerce store with own products and print on demand (Next.js with TS, Payload CMS, PostgreSQL, Deeply API and Stripe)
+• Multi Language Website with blog and e-commerce store with own products and print on demand (Next.js with TS, Payload CMS, PostgreSQL, Deepl API and Stripe)
 
 • Restfull Tax System – Tax platform built with React (JavaScript)
 
