@@ -5,20 +5,22 @@ I'm a Software Developer passionate about creating innovative solutions. I have 
 
 🛠️ **Tech Stack & Skills**
 
-💻 JavaScript, TypeScript, C, React, React Native, Next.js, HTML, CSS, Expo;
+💻 JavaScript, TypeScript, React, React Native (Expo), Next.js, HTML, CSS
 
-🧩 Styled Components, Tailwind CSS, MUI (Material UI), Shadcn, PrimeReact, Headless UI, Rombo, Framer Motion, Nuka Carousel, Embla Carousel, Moti;
+🖥️ Node.js, C, Sanity.io, Firebase, Payload CMS, AWS S3, UploadThing, Vercel, PostgreSQL
 
-🖥️ Node.js, JavaScript, Sanity.io, Firebase, Payload CMS, AWS S3, UploadThing, Vercel, PostgreSQL;
+🧩 Styled Components, Tailwind CSS, MUI (Material UI), Shadcn, PrimeReact, Headless UI, Rombo, Framer Motion, Nuka Carousel, Embla Carousel
 
-🔧 Git, GitHub, GitLab, REST API, HTTP, Swagger, Figma, Jira, Clockify;
+🔧 Git, GitHub, GitLab, Figma, Jira, PgAdmin, Insomnia, Swagger, Vercel, Netlify, Stripe API, Printfull API
+
+and much more...
 
 
 🚀 **Featured Projects**
 
-• Restfull Tax System – Tax platform built with React (JavaScript)
+• Multi Language Website with blog and e-commerce store, own products and print on demand (Next.js with TS, Payload CMS, PostgreSQL and Stripe)
 
-• CMS Website – Website for an association in NIGER using Next.js (TypeScript), Payload CMS, PostgreSQL and Stripe
+• Restfull Tax System – Tax platform built with React (JavaScript)
 
 • Movies Mobile App – Mobile app built with React Native (TypeScript)
 
